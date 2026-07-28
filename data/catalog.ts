@@ -83,7 +83,7 @@ export const featuredProducts: Product[] = [
     price: "Q 5,999",
     spec: "No incluye barra y discos",
     image:
-      "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1200&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1590487988256-9ed24133863e?q=80&w=1200&auto=format&fit=crop",
   },
   {
     name: "Rack de Sentadillas con Barra Para Dominadas",
@@ -91,7 +91,7 @@ export const featuredProducts: Product[] = [
     price: "Q 2,699",
     spec: "Ideal para gimnasio en casa",
     image:
-      "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1200&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?q=80&w=1200&auto=format&fit=crop",
   },
   {
     name: "Banca Ajustable Industrial",
@@ -99,7 +99,7 @@ export const featuredProducts: Product[] = [
     price: "Q 4,500",
     spec: "Hierro 2.5mm · Carga 660 lb",
     image:
-      "https://images.unsplash.com/photo-1571902943202-507ec2618e8f?q=80&w=1200&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1546483875-ad9014c88eba?q=80&w=1200&auto=format&fit=crop",
   },
   {
     name: "Barra Olímpica Negra 20kg",
@@ -107,7 +107,7 @@ export const featuredProducts: Product[] = [
     price: "Q 1,200",
     spec: "750 lb de capacidad · 2 cojinetes",
     image:
-      "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?q=80&w=1200&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1620188467120-5042ed1eb5da?q=80&w=1200&auto=format&fit=crop",
   },
   {
     name: "Bumper Plate Negro 45 lb",
@@ -115,7 +115,7 @@ export const featuredProducts: Product[] = [
     price: "Q 700",
     spec: "Hierro con recubrimiento de caucho",
     image:
-      "https://images.unsplash.com/photo-1517344884509-a0c97ec11bcc?q=80&w=1200&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1526401485004-46910ecc8e51?q=80&w=1200&auto=format&fit=crop",
   },
   {
     name: "Máquina 4 Estaciones",
@@ -131,7 +131,7 @@ export const featuredProducts: Product[] = [
     price: "Q 21,500",
     spec: "Motor 4.0 hp · Inclinación 0-15",
     image:
-      "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=1200&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1519505907962-0a6cb0167c73?q=80&w=1200&auto=format&fit=crop",
   },
   {
     name: "Chaleco Con Peso 20 kg",
@@ -139,7 +139,7 @@ export const featuredProducts: Product[] = [
     price: "Q 1,400",
     spec: "20 placas de hierro de 1kg",
     image:
-      "https://images.unsplash.com/photo-1517963628607-235ccdd5476c?q=80&w=1200&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1599058917212-d750089bc07e?q=80&w=1200&auto=format&fit=crop",
   },
 ];
 
