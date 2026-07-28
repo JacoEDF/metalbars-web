@@ -25,6 +25,9 @@ export const metadata: Metadata = {
     images: ["/og-image.jpg"],
     locale: "es_GT",
   },
+  other: {
+    "facebook-domain-verification": "xv86eat4lo5jnw9ua1uro7wkfw0k6k",
+  },
 };
 
 export default function RootLayout({
